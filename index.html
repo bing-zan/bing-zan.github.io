@@ -252,8 +252,6 @@
   font-size: 0.9rem;
   margin: 0;
 }
-.fig-grid-wide{ grid-template-columns: 1fr; margin-top: 16px; }
-.fig-grid-wide .fig-thumb{ height: auto; }
 .fig-card:hover{
   box-shadow: 0 10px 24px rgba(0,0,0,.08);
 }
@@ -595,28 +593,6 @@
     该流程实现了追踪自动化，将分析时间从约 2 小时缩短至 5 分钟，其准确性已通过人工追踪验证。
   </p>
 
-  <!-- FIGURE (full width) -->
-  <div class="fig-grid fig-grid-wide">
-    <div class="fig-card">
-      <button class="fig-btn"
-        data-title="AI-assisted microscopy analysis of HIV-1 protease activation and maturation"
-        data-img="hiv-maturation.svg"
-        data-caption="Illustrative schematic. (A) TIRF live-cell imaging and single-particle tracking of virions assembling at the plasma membrane. (B) AI-assisted pipeline: the particle signal keeps rising while Gag assembles; once protease is activated the YFP donor is dequenched and rises, directly excited mCherry stays stable, and the FRET signal drops. (C) Assembly precedes protease activation: Gag recruitment, lattice assembly and budding give an immature virion carrying the intact YFP-cleavage site-mCherry-Vpr surrogate substrate (high FRET); protease cleavage then separates the FRET pair and matures the particle (FRET lost, conical capsid).">
-        <img class="fig-thumb" src="hiv-maturation.svg"
-             alt="Illustration of TIRF single-virion microscopy, AI tracking software with YFP, mCherry and FRET traces, and HIV-1 assembly, protease activation and maturation read out by a Vpr-carried YFP-mCherry surrogate substrate" />
-        <div class="fig-meta">
-          <p class="fig-title">
-            <span class="lang-en">From single-virion imaging to protease activation and maturation</span>
-            <span class="lang-zh">从单病毒成像到蛋白酶激活与成熟</span>
-          </p>
-          <p class="fig-sub">
-            <span class="lang-en">Illustrative schematic: TIRF imaging, AI-assisted tracking, and a Vpr-carried YFP–mCherry surrogate substrate reporting protease cleavage (YFP ↑, mCherry stable, FRET ↓).</span>
-            <span class="lang-zh">示意图：TIRF 成像、AI 辅助追踪，以及由 Vpr 携带、报告蛋白酶切割的 YFP–mCherry 替代底物（YFP 上升，mCherry 稳定，FRET 下降）。</span>
-          </p>
-        </div>
-      </button>
-    </div>
-  </div>
 </section>
     
 <!--
