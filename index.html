@@ -252,6 +252,8 @@
   font-size: 0.9rem;
   margin: 0;
 }
+.fig-grid-wide{ grid-template-columns: 1fr; margin-top: 16px; }
+.fig-grid-wide .fig-thumb{ height: auto; }
 .fig-card:hover{
   box-shadow: 0 10px 24px rgba(0,0,0,.08);
 }
@@ -592,6 +594,29 @@
     在埃默里大学，我开发了基于人工智能的显微成像分析流程和机器学习模型，用于从单病毒追踪数据中预测 HIV-1 成熟事件。
     该流程实现了追踪自动化，将分析时间从约 2 小时缩短至 5 分钟，其准确性已通过人工追踪验证。
   </p>
+
+  <!-- FIGURE (full width) -->
+  <div class="fig-grid fig-grid-wide">
+    <div class="fig-card">
+      <button class="fig-btn"
+        data-title="AI-assisted microscopy analysis of HIV-1 assembly and maturation"
+        data-img="hiv-maturation.svg"
+        data-caption="Illustrative schematic: (A) live-cell single-virus imaging and tracking; (B) AI-assisted pipeline that detects, tracks and classifies virions to predict maturation events; (C) HIV-1 Gag assembly, budding and protease-driven maturation from immature to mature virion.">
+        <img class="fig-thumb" src="hiv-maturation.svg"
+             alt="Illustration of single-virus microscopy, AI tracking software, and HIV-1 assembly and maturation" />
+        <div class="fig-meta">
+          <p class="fig-title">
+            <span class="lang-en">From single-virus imaging to predicted maturation events</span>
+            <span class="lang-zh">从单病毒成像到成熟事件预测</span>
+          </p>
+          <p class="fig-sub">
+            <span class="lang-en">Illustrative schematic: microscopy, AI-assisted tracking software, and HIV-1 assembly and maturation.</span>
+            <span class="lang-zh">示意图：显微成像、AI 辅助追踪软件，以及 HIV-1 组装与成熟过程。</span>
+          </p>
+        </div>
+      </button>
+    </div>
+  </div>
 </section>
     
 <!--
@@ -684,7 +709,7 @@
 
   <div class="card">
     <div class="item">
-      <div class="title">2021-2025  Ph.D. in Physics</div>
+      <div class="title">2021-2025  Ph.D. in Physics (优秀毕业生, Outstanding Graduate)</div>
       <div class="meta">
         School of Physics and Astronomy, Shanghai Jiao Tong University, Shanghai, China
       </div>
@@ -928,6 +953,7 @@
       modalCaption.textContent = btn.dataset.caption || "";
       modalLink.href = btn.dataset.link || "#";
       modalLink.textContent = btn.dataset.linktext || "Publication link";
+      modalLink.style.display = btn.dataset.link ? "" : "none";
 
       overlay.style.display = "flex";
       document.body.style.overflow = "hidden";
